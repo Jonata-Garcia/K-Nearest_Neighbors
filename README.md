@@ -42,4 +42,3 @@ Este projeto apresenta diferentes aplicações do algoritmo **KNN** em Python, u
 Demonstrar, de forma prática e didática, o uso do algoritmo **KNN** em diferentes problemas de **classificação** e **regressão**, explorando desde exemplos simples até aplicações em datasets reais.
 
 ---
-✍️ Autor: *Seu Nome Aqui*
